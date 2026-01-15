@@ -1,0 +1,155 @@
+:root {
+  --primary: #0b5fff;
+  --accent: #ff2e63;
+  --bg-dark: rgba(0, 0, 0, 0.55);
+  --text: #ffffff;
+  --card-bg: rgba(255, 255, 255, 0.12);
+  --border: rgba(255, 255, 255, 0.25);
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: var(--text);
+  background: #0a1a3a url('fondo-tesla.png.jpeg') center/cover no-repeat fixed;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(10, 26, 58, 0.7), rgba(10, 26, 58, 0.9));
+  pointer-events: none;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  background: var(--bg-dark);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--border);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+}
+
+.logo img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+}
+
+.nav a {
+  color: #cfe3ff;
+  text-decoration: none;
+  margin-left: 16px;
+  font-weight: 500;
+}
+.nav a:hover { color: #fff; }
+
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.hero {
+  text-align: center;
+  padding: 40px 20px;
+  background: var(--bg-dark);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  backdrop-filter: blur(6px);
+}
+
+.hero h1 {
+  margin: 0 0 8px;
+  font-size: 2.2rem;
+}
+
+.sub {
+  margin: 0 0 18px;
+  color: #cfe3ff;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+  box-shadow: 0 8px 20px rgba(11, 95, 255, 0.35);
+}
+.btn-primary:hover { background: #0847c7; }
+
+.contador, .nota {
+  margin-top: 14px;
+  color: #e6f0ff;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  backdrop-filter: blur(4px);
+}
+
+.card h3 { margin-top: 0; }
+
+.banner {
+  margin-top: 28px;
+  padding: 24px;
+  background: var(--bg-dark);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  text-align: center;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin: 12px 0 6px;
+}
+
+.tag {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid var(--border);
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+}
+
+.aclaracion {
+  color: #cfe3ff;
+  font-size: 0.95rem;
+}
+
+.footer {
+  text-align: center;
+  padding: 24px;
+  color: #cfe3ff;
+}
